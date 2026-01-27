@@ -68,7 +68,7 @@ export default function HeroSection() {
                   <div style={{ marginTop: 12, display: "flex", gap: 8, justifyContent: "center" }}>
             <a
               className="social"
-              href="https://linkedin.com/in/khushikumari"
+              href="www.linkedin.com/in/khushi-kumari-481a3b1a4"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -77,7 +77,7 @@ export default function HeroSection() {
             </a>
             <a
               className="social"
-              href="https://github.com/khushikumari"
+              href="https://github.com/coderkhusshi"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
@@ -86,7 +86,7 @@ export default function HeroSection() {
             </a>
             <a
               className="social"
-              href="https://youtube.com/@KhushiKumari"
+              href="https://youtube.com/@rankscodingwalah?si=pE-2knTGP0XTbSOa"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="YouTube"

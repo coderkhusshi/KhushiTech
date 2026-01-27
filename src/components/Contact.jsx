@@ -89,7 +89,7 @@ export default function Contact() {
             </p>
             <p className="muted">
               <i className="fas fa-phone"></i> <strong>Phone:</strong>{" "}
-              <a href="tel:+919296852141">+91 92968 52141</a>
+              <a href="tel:+919296852141">+91 9296852141</a>
             </p>
             <p className="muted">
               <i className="fas fa-map-marker-alt"></i>{" "}
@@ -106,7 +106,7 @@ export default function Contact() {
             <div className="contact-social-row">
               <a
                 className="social"
-                href="https://linkedin.com/in/khushikumari"
+                href="www.linkedin.com/in/khushi-kumari-481a3b1a4"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
