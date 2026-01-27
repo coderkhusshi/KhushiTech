@@ -68,7 +68,7 @@ export default function HeroSection() {
                   <div style={{ marginTop: 12, display: "flex", gap: 8, justifyContent: "center" }}>
             <a
               className="social"
-              href="www.linkedin.com/in/khushi-kumari-481a3b1a4"
+              href="https://www.linkedin.com/in/khushi-kumari-481a3b1a4/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
