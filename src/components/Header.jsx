@@ -28,7 +28,7 @@ export default function Header() {
           {/* Left: brand */}
           <div className="nav-left">
             <a className="brand" href="#home">
-              <img src="/Media/profilepic.jpg" alt="Khushi" />
+              <img src="/Media/profilepic.png" alt="Khushi" />
               <span>Khushi Kumari</span>
             </a>
           </div>

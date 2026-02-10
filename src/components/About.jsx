@@ -25,7 +25,7 @@ export default function About() {
         </div>
 
         <div className="card" style={{ textAlign: "center" }}>
-          <img src="/Media/profilepic.jpg" alt="Khushi" style={{ width: 140, height: 140, borderRadius: 12, margin: "0 auto 12px" }} loading="lazy" />
+          <img src="/Media/profilepic.png" alt="Khushi" style={{ width: 140, height: 140, borderRadius: 12, margin: "0 auto 12px" }} loading="lazy" />
           <h4 style={{ margin: "6px 0" }}>Teaching style</h4>
           <p className="muted" style={{ lineHeight: 1.6 }}>
             Project-first, outcome-driven. Short focused sessions with hands-on tasks, real deployments, and code reviews.

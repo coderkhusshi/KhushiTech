@@ -54,7 +54,7 @@ export default function HeroSection() {
         </div>
 
         <aside className="profile">
-          <img src="/Media/profilepic.jpg" alt="pict" loading="lazy" />
+          <img src="/Media/profilepic.png" alt="pict" loading="lazy" />
           <h3>Khushi Kumari</h3>
           <p className="muted">Java Full Stack Developer & Instructor</p>
           <div className="skills" aria-hidden="false">
